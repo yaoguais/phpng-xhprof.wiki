@@ -1,1 +1,6 @@
-Welcome to the phpng-xhprof wiki!
+简体中文:
+
+欢迎阅读PHPNG-XHPROF的WIKI,这里主要讲解该扩展实现的一些细节以及怎样去修改它。
+
+ - [zh-cn_简介及环境搭建](zh-cn简介及环境搭建)
+
